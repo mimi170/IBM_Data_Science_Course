@@ -1,0 +1,123 @@
+# Categories of Data Science Tools
+
+## 1. Data Science Task Categories
+
+### 1. Data Management
+Data Management is the process of collecting, persisting (storing), and retrieving data securely, efficiently, and cost-effectively.
+
+Data can be collected from different sources, such as Twitter, Flipkart, media, and sensors. The collected data is stored in persistent storage so that it is available whenever needed.
+
+### 2. Data Integration and Transformation
+
+Data Integration and Transformation is the process of Extracting, Transforming, and Loading data. This process is called **ETL**.
+
+**ETL Process:**
+
+- **Extract:** Extract data from different repositories, such as databases, data cubes, and flat files, and bring it into a central repository.
+- **Transform:** Transform the values, structure, and format of data into the required format.
+- **Load:** Load the transformed data into a central repository.
+
+**Data Warehouse:** A central repository primarily used to collect and store massive amounts of data for data analysis.
+
+### 3. Data Visualization
+
+Data Visualization is the graphical representation of data and information.
+
+Data can be represented using charts, plots, maps, and animations. It helps decision-makers understand information more effectively.
+
+Types of Data Visualization:
+
+- **Bar Chart:** Compares the size of different components.
+- **Treemap:** Displays hierarchical data.
+- **Line Chart:** Plots a series of data points over time.
+- **Map Chart:** Displays data according to location.
+
+### 4. Model Building
+
+Model Building is the process of training data and analyzing patterns using Machine Learning algorithms.
+
+The system learns how to make predictions or decisions. The trained model can then make predictions on new, unseen data.
+
+**Example:** IBM Watson Machine Learning.
+
+### 5. Model Deployment
+
+Model Deployment is the process of integrating a developed model into a production environment.
+
+A Machine Learning model is made available to third-party applications through APIs. Business users can access and interact with the model through these applications to make data-based decisions.
+
+**Example:** SPSS Collaboration and Deployment Services.
+
+### 6. Model Monitoring and Assessment
+
+Model Monitoring and Assessment involve continuous quality checks to ensure a model's accuracy, fairness, and robustness.
+
+- **Model Monitoring:** Tracks the performance of deployed models in a production environment.
+- **Model Assessment:** Evaluates model performance using metrics such as F1 Score, True Positive Rate, and Sum of Squared Error.
+
+**Examples:** Fiddler and IBM Watson OpenScale.
+
+---
+
+## 2. Code Asset Management
+
+Code Asset Management provides a unified view for managing an inventory of code assets.
+
+During model development, code may need to be updated, bugs fixed, and features improved. These activities require version control.
+
+- **Version Control:** Tracks and manages changes to a software project's code.
+- **Centralized Repository:** Allows team members to upload, edit, and manage code files.
+- **Collaboration:** Allows different developers to share and update the same project.
+- **Access Control:** Manages who can access and work with code.
+
+**Example:** GitHub.
+
+---
+
+## 3. Data Asset Management (DAM)
+
+Data Asset Management, also called Digital Asset Management (DAM), is the process of organizing and managing important data collected from different sources.
+
+It helps store and organize images, videos, text, and other data in a central location and controls who can access, edit, and manage the data.
+
+DAM platforms support:
+
+- Versioning
+- Collaboration
+- Replication
+- Backup
+- Access Rights Management
+
+---
+
+## 4. Development Environment (IDE)
+
+Development Environments are also called Integrated Development Environments (IDEs).
+
+They provide a workspace and tools to develop, implement, execute, test, and deploy source code.
+
+IDEs may provide testing and simulation tools to imitate real-world conditions and observe how code will behave after deployment.
+
+**Example:** IBM Watson Studio.
+
+---
+
+## 5. Execution Environment
+
+An Execution Environment provides libraries to compile source code and system resources to execute and verify code.
+
+Cloud-based execution environments are not tied to specific hardware or software. They provide tools for:
+
+- Data Preprocessing
+- Model Training
+- Model Deployment
+
+---
+
+## 6. Integrated Visual Tools
+
+Fully integrated visual tools cover different Data Science tooling components and can be used to develop Machine Learning and Deep Learning models.
+
+**Examples:**
+- IBM Watson Studio
+- IBM Cognos Dashboard Embedded
