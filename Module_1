@@ -2,60 +2,54 @@
 
 ## 1. Data Science Task Categories
 
-### 1. Data Management
+### 1.1 Data Management
 Data Management is the process of collecting, persisting (storing), and retrieving data securely, efficiently, and cost-effectively.
 
-Data can be collected from different sources, such as Twitter, Flipkart, media, and sensors. The collected data is stored in persistent storage so that it is available whenever needed.
+Data can be collected from different sources, such as Twitter, Flipkart, media, and sensors. The collected data is stored in persistent storage for future use.
 
-### 2. Data Integration and Transformation
+### 1.2 Data Integration and Transformation
 
 Data Integration and Transformation is the process of Extracting, Transforming, and Loading data. This process is called **ETL**.
 
 **ETL Process:**
 
-- **Extract:** Extract data from different repositories, such as databases, data cubes, and flat files, and bring it into a central repository.
-- **Transform:** Transform the values, structure, and format of data into the required format.
+- **Extract:** Extract data from different repositories, such as databases, data cubes, and flat files.
+- **Transform:** Transform the values, structure, and format of data.
 - **Load:** Load the transformed data into a central repository.
 
-**Data Warehouse:** A central repository primarily used to collect and store massive amounts of data for data analysis.
+**Data Warehouse:** A central repository used to collect and store massive amounts of data for data analysis.
 
-### 3. Data Visualization
+### 1.3 Data Visualization
 
-Data Visualization is the graphical representation of data and information.
+Data Visualization is the graphical representation of data and information using charts, plots, maps, and animations.
 
-Data can be represented using charts, plots, maps, and animations. It helps decision-makers understand information more effectively.
-
-Types of Data Visualization:
+**Types of Data Visualization:**
 
 - **Bar Chart:** Compares the size of different components.
 - **Treemap:** Displays hierarchical data.
-- **Line Chart:** Plots a series of data points over time.
-- **Map Chart:** Displays data according to location.
+- **Line Chart:** Plots data points over time.
+- **Map Chart:** Displays data according to geographical locations.
 
-### 4. Model Building
+### 1.4 Model Building
 
 Model Building is the process of training data and analyzing patterns using Machine Learning algorithms.
 
-The system learns how to make predictions or decisions. The trained model can then make predictions on new, unseen data.
+The system learns to make predictions or decisions and can use the trained model to predict new, unseen data.
 
-**Example:** IBM Watson Machine Learning.
-
-### 5. Model Deployment
+### 1.5 Model Deployment
 
 Model Deployment is the process of integrating a developed model into a production environment.
 
-A Machine Learning model is made available to third-party applications through APIs. Business users can access and interact with the model through these applications to make data-based decisions.
+A Machine Learning model is made available to third-party applications through APIs.
 
-**Example:** SPSS Collaboration and Deployment Services.
+**API (Application Programming Interface):** Allows third-party applications to communicate with and use a deployed model.
 
-### 6. Model Monitoring and Assessment
+### 1.6 Model Monitoring and Assessment
 
 Model Monitoring and Assessment involve continuous quality checks to ensure a model's accuracy, fairness, and robustness.
 
 - **Model Monitoring:** Tracks the performance of deployed models in a production environment.
-- **Model Assessment:** Evaluates model performance using metrics such as F1 Score, True Positive Rate, and Sum of Squared Error.
-
-**Examples:** Fiddler and IBM Watson OpenScale.
+- **Model Assessment:** Evaluates model performance using metrics such as F1 Score, True Positive Rate, and Sum of Squared Error (SSE).
 
 ---
 
@@ -63,14 +57,13 @@ Model Monitoring and Assessment involve continuous quality checks to ensure a mo
 
 Code Asset Management provides a unified view for managing an inventory of code assets.
 
-During model development, code may need to be updated, bugs fixed, and features improved. These activities require version control.
+It helps developers update code, fix bugs, improve features, and manage changes through version control.
 
-- **Version Control:** Tracks and manages changes to a software project's code.
-- **Centralized Repository:** Allows team members to upload, edit, and manage code files.
-- **Collaboration:** Allows different developers to share and update the same project.
-- **Access Control:** Manages who can access and work with code.
+**Version Control:** A system used to track and manage changes to a software project's code.
 
-**Example:** GitHub.
+**Centralized Repository:** A shared location where team members can upload, edit, and manage code files.
+
+**Collaboration:** Allows different developers to share and update the same project.
 
 ---
 
@@ -78,7 +71,7 @@ During model development, code may need to be updated, bugs fixed, and features 
 
 Data Asset Management, also called Digital Asset Management (DAM), is the process of organizing and managing important data collected from different sources.
 
-It helps store and organize images, videos, text, and other data in a central location and controls who can access, edit, and manage the data.
+It helps store and organize images, videos, text, and other data in a central location.
 
 DAM platforms support:
 
@@ -92,13 +85,17 @@ DAM platforms support:
 
 ## 4. Development Environment (IDE)
 
-Development Environments are also called Integrated Development Environments (IDEs).
+IDE stands for **Integrated Development Environment**.
 
-They provide a workspace and tools to develop, implement, execute, test, and deploy source code.
+It provides a workspace and tools to:
 
-IDEs may provide testing and simulation tools to imitate real-world conditions and observe how code will behave after deployment.
+- Develop source code
+- Implement programs
+- Execute code
+- Test and simulate code
+- Deploy source code
 
-**Example:** IBM Watson Studio.
+IDEs also provide testing and simulation tools to understand how code will behave after deployment.
 
 ---
 
@@ -106,7 +103,9 @@ IDEs may provide testing and simulation tools to imitate real-world conditions a
 
 An Execution Environment provides libraries to compile source code and system resources to execute and verify code.
 
-Cloud-based execution environments are not tied to specific hardware or software. They provide tools for:
+Cloud-based execution environments are not tied to specific hardware or software.
+
+They provide tools for:
 
 - Data Preprocessing
 - Model Training
@@ -117,7 +116,3 @@ Cloud-based execution environments are not tied to specific hardware or software
 ## 6. Integrated Visual Tools
 
 Fully integrated visual tools cover different Data Science tooling components and can be used to develop Machine Learning and Deep Learning models.
-
-**Examples:**
-- IBM Watson Studio
-- IBM Cognos Dashboard Embedded
