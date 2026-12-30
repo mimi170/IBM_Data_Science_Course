@@ -80,3 +80,182 @@ In this video, you learned that:
 - Jupyter Notebooks are used in Data Science for recording experiments and projects.
 - Jupyter Lab is compatible with many files and Data Science languages.
 - And there are different ways to install and use Jupyter Notebooks.
+
+# Getting Started with Jupyter
+
+Welcome to “Getting started with Jupyter.” After watching this video, you will be able to:
+
+- Describe how to run, insert, and delete a cell in a notebook.
+- Work with multiple notebooks.
+- Present the notebook.
+- Shut down the notebook session.
+
+---
+
+## 1. Launching JupyterLab
+
+In the lab session of this module, you can launch a notebook using the Skills Network virtual environment.
+
+After selecting the check box, click the Open tool tab, and the environment will open the Jupyter Lab.
+
+Here you see the open notebook.
+
+---
+
+## 2. Renaming a Notebook
+
+On opening the notebook, you can change the name of the notebook.
+
+1. Click File.
+2. Then click Rename Notebook to give the required name.
+3. And you can now start working on your new notebook.
+
+In the new notebook, print “hello world”.
+
+Then click the Run button to show that the environment is giving the correct output.
+
+---
+
+## 3. Running Code Cells
+
+On the main menu bar at the top, click Run.
+
+In the drop-down menu, click Run Selected Cells to run the current highlighted cells.
+
+Alternatively, you can use a shortcut, press Shift + Enter.
+
+In case you have multiple code cells, click Run All cells to run the code in all the cells.
+
+---
+
+## 4. Inserting and Deleting Cells
+
+You can add code by inserting a new cell.
+
+To add a new cell, click the plus symbol in the toolbar.
+
+In addition, you can delete a cell.
+
+1. Highlight the cell.
+2. On the main menu bar, click Edit.
+3. Then click Delete Cells.
+
+Alternatively, you can use a shortcut by pressing D twice on the highlighted cell.
+
+Also, you can move the cells up or down as required.
+
+---
+
+## 5. Working with Multiple Notebooks
+
+So, now you have learned to work with a single notebook.
+
+Next, let’s learn to work with multiple notebooks.
+
+Click the plus button on the toolbar and select the file you want to open.
+
+Another notebook will open.
+
+Alternatively, you can click File on the menu bar and click Open a new launcher or Open a new notebook.
+
+And when you open the new file, you can move them around.
+
+For example, as shown, you can place the notebooks side by side.
+
+On one notebook, you can assign variable one to the number 1, and variable two to the number 2 and then you can print the result of adding the numbers one and two.
+
+---
+
+## 6. Presenting a Notebook
+
+As a data scientist, it is important to communicate your results.
+
+Jupyter supports presenting results directly from the notebooks.
+
+You can create a Markdown to add titles and text descriptions to help with the flow of the presentation.
+
+To add markdown, click Code and select Markdown.
+
+You can create line plots and convert each cell and output into a slide or sub-slide in the form of a presentation.
+
+The slides functionality in Jupyter allows you to deliver code, visualization, text, and outputs of the executed code as part of a project.
+
+---
+
+## 7. Shutting Down Notebook Sessions
+
+Now, when you have completed working with your notebook or notebooks, you can shut them down.
+
+Shutting down notebooks release their memory.
+
+1. Click the stop icon on the sidebar, it is the second icon from the top.
+2. You can terminate all sessions at once or shut them down individually.
+
+And after you shut down the notebook session, you will see “no kernel” at the top right.
+
+This confirms it is no longer active, you can now close the tabs.
+
+---
+
+## 8. Summary
+
+In this video, you learned how to:
+
+- Run, delete, and insert a code cell.
+- Run multiple notebooks at the same time.
+- Present a notebook using a combination of Markdown and code cells.
+- Shut down your notebook sessions after you have completed your work.
+
+# Jupyter Kernels
+
+
+## 1. What is a Notebook Kernel?
+
+A notebook kernel is a computational engine that executes the code contained in a Notebook file.
+
+Jupyter Kernels for many languages exist, and we will explore some that are relevant in Data Science.
+
+When a Notebook document opens, the related kernel launches automatically.
+
+When the Notebook is executed, the kernel performs the computation and produces the results.
+
+Depending on your settings, you may need to install other notebook languages in your Jupyter environment.
+
+In the Skills Network lab environment, a few languages have been pre-installed for you.
+
+---
+
+## 2. Python Kernel
+
+The first one is the Python kernel.
+
+When you launch a notebook, pick the language you are interested in for your Data Science project.
+
+The Python kernel allows you to run python cells.
+
+You can run the Python script in the cells to produce an output.
+
+The top right corner of the Notebook shows the name of the kernel.
+
+Here it shows the Python kernel.
+
+---
+
+## 3. Working with Different Kernels
+
+You have the option to run other kernels.
+
+The Skills Network virtual Jupyter environment has Apache, Julia, R, and Swift.
+
+You can use any language to execute your code, either by selecting the kernel on the launch page or clicking the top right icon and selecting the kernel from the drop-down menu.
+
+If running the kernel on your local machine, you will need to manually install the languages through your command line interface (CLI).
+
+---
+
+## 4. Summary
+
+In this video, you learned that:
+
+- The kernel acts like a computational engine and executes the code in a Notebook file.
+- Jupyter Notebook supports different languages, and you can switch to a different kernel as per your requirement.
